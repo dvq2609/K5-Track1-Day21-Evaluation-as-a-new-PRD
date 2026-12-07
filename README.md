@@ -86,13 +86,16 @@ Bản 90 phút và cách chia giờ chi tiết: [docs/08-submission.md](docs/08-
 
 ## Thông tin học viên
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Bài đã chọn: A / B / C <!-- Chọn một -->
-- Công cụ và model dùng cho Chat App v1 và v2: <!-- Điền -->
+- Họ và tên: Dong Van Quyen
+- Mã học viên: 2A202603769
+- Bài đã chọn: A — Trợ lý đặt vé xe. Bài làm dùng đặc tả riêng trong [1-task.md](ngay-21/1-task.md).
+- Công cụ và model dùng cho Chat App v1 và v2: ChatGPT, GPT‑6.2
+- Ngày ghi nhận: 07/12/2026
+
+Bài đã chạy theo schema `status,origin,destination,travel_date,departure_time,ticket_count,reply` trước khi chuyển vào bản fork. Ví dụ Nhà xe Đồng Hành trong repo lớp dùng schema `intent,from,to,date,time,seats,seat_type,missing,reply`. Kết quả dưới đây áp dụng cho đặc tả đã chạy.
 
 ## Ba dòng trả lời sếp
 
-- Kết quả v1: <!-- Điền sau khi chạy -->
-- Kết quả v2: <!-- Điền sau khi chạy -->
-- Quyết định Ship / Iterate / Revert và lý do theo luật đã chốt: <!-- Điền -->
+- Kết quả v1: 22/24 ca đạt, C3 trung bình 1,92/2, 0 lỗi nghiêm trọng. [Điểm và lỗi theo nhóm](ngay-21/4-analysis.md)
+- Kết quả v2: 24/24 ca đạt, C3 trung bình 2,00/2, 0 lỗi nghiêm trọng. [Bảng điểm v2](ket-qua/v2.csv)
+- Quyết định: **Ship v2** vì A18 và A20 cải thiện, các ca còn lại giữ nguyên điểm và v2 đạt mọi ngưỡng đã chốt. [Báo cáo quyết định](ngay-21/5-decision.md)
